@@ -3,7 +3,7 @@
 ## NOMBRE COMPLETO: MIJAEL DAVID QUENALLATA CONDORI
 ## LEGAJO: 208.119-2
 
-![Texto alternativo](./imagen.jpg "FOTO")
+![FOTO](./foto.jpg)
 
 ### DESCRIPCIÓN
 ---------
