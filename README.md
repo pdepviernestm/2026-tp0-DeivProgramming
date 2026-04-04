@@ -1,16 +1,39 @@
-# PRESENTACION
+# 📌 Presentación
 
-## NOMBRE COMPLETO: MIJAEL DAVID QUENALLATA CONDORI
-## LEGAJO: 208.119-2
+## 👤 Datos personales
+- Nombre completo: Mijael David Quenallata Condori  
+- Legajo: 208.119-2  
 
-![FOTO](./foto.jpg)
+## 📷 Foto
+![Foto](./foto.jpg)
 
-### DESCRIPCIÓN
----------
-Hola me llamo David
-Cursando pdep
-Espectativas, cursar diseño el proximo año
-Me gusta la musica, a veces todo guitarra
+## 🧾 Sobre mí
+Hola, me llamo David. 
 
----------
+Me interesa la programación por el proceso de construir soluciones y entender cómo se llega a un resultado funcional.
 
+## 💻 Conocimientos
+Lenguajes:
+- C  
+- C++  
+- Haskell, Wollok, Prolog  (por estar recursando)
+
+Herramientas:
+- VS Code  
+- Notion  
+
+## 🧩 Experiencia
+- Trabajo práctico en C++: interfaz de un juego.
+- Desarrollo inicial de una página web (frontend y algo de backend).  
+
+## 🎯 Intereses
+- Desarrollo de software.
+- Exploración de distintas áreas (backend, frontend, diseño).
+- Nuevas tecnologías.
+- Uso de la tecnologia para investigacion.
+- Música instrumental y guitarra.
+
+## 🚀 Objetivo
+- Cursar Diseño el próximo año  
+
+---
