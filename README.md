@@ -22,10 +22,6 @@ Herramientas:
 - VS Code  
 - Notion  
 
-## 🧩 Experiencia
-- Trabajo práctico en C++: interfaz de un juego.
-- Desarrollo inicial de una página web (frontend y algo de backend).  
-
 ## 🎯 Intereses
 - Desarrollo de software.
 - Exploración de distintas áreas (backend, frontend, diseño).
